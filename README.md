@@ -26,7 +26,6 @@
 | **[⚡ Telegram Bulk Uploader](https://github.com/adityaagrawal04/telegram-bulk-uploader)** | **The fastest Telegram uploader on the internet.** 16x parallel MTProto highway (25–50 MB/s), lossless FFmpeg video splitting for >2GB/4GB files, atomic resume ledger, and Arc & Okala-inspired glassmorphic UI. | `Python` `Telethon` `FastAPI` `FFmpeg` | [![PyPI](https://img.shields.io/pypi/v/telegram-bulk-uploader?color=0073b7)](https://pypi.org/project/telegram-bulk-uploader/) |
 | **[📸 GramSort](https://github.com/adityaagrawal04/gramsort)** | Smart media management, categorization, and sorting utility for digital assets and photography. | `Python` `Automation` | Active |
 | **[💼 Job Tracker](https://github.com/adityaagrawal04/Job-Tracker)** | Minimalist dashboard to organize, track, and monitor job applications and recruitment pipeline stages. | `Web` `Productivity` | Active |
-| **[📰 Nagpur Khabar](https://github.com/adityaagrawal04/nagpur-khabar)** | Curated regional news aggregator keeping local updates fast, focused, and noise-free. | `Python` `Scraping` `News` | Active |
 
 ---
 
