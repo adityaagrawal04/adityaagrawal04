@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/adityaagrawal04?tab=followers"><img src="https://img.shields.io/github/followers/adityaagrawal04?label=Followers&style=for-the-badge&color=6c5ce7&logo=github" /></a>
   <a href="https://pypi.org/user/adityaagrawal04"><img src="https://img.shields.io/badge/PyPI-Publisher-blue?style=for-the-badge&logo=pypi&logoColor=white" /></a>
-  <a href="mailto:966524b@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-fd79a8?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/adityaagrawal04/telegram-bulk-uploader"><img src="https://img.shields.io/badge/Featured-Telegram--Uploader-fd79a8?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 </p>
 
 ---
@@ -66,4 +66,3 @@
 
 - 🌐 **GitHub:** [@adityaagrawal04](https://github.com/adityaagrawal04)
 - 📦 **PyPI:** [telegram-bulk-uploader](https://pypi.org/project/telegram-bulk-uploader/)
-- ✉️ **Email:** `966524b@gmail.com`
