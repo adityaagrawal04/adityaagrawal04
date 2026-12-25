@@ -1,0 +1,6 @@
+
+# Security hardening — exclude secrets, keys, local DBs & artifacts
+.env
+.env.*
+.DS_Store
+Thumbs.db

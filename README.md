@@ -66,3 +66,7 @@
 
 - 🌐 **GitHub:** [@adityaagrawal04](https://github.com/adityaagrawal04)
 - 📦 **PyPI:** [telegram-bulk-uploader](https://pypi.org/project/telegram-bulk-uploader/)
+
+---
+
+<sub>Copyright © 2026 Aditya Sanjay Agrawal. All rights reserved. See [LICENSE](LICENSE).</sub>
